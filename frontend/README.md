@@ -1,0 +1,9 @@
+# cdk for aws resources
+
+### INSTALL 
+
+npm install
+
+### RUN
+
+sh deploystack.sh <REPLACE_WITH_APP_NAME> <REPLACE_WITH_ACCESS_KEY> <REPLACE_WITH_SECRET_KEY> <REPLACE_WITH_REGION> <REPLACE_WITH_ACCOUNT_ID>
